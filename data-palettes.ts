@@ -1,0 +1,88 @@
+import type { ColorPalette } from './types';
+
+export const PRESET_PALETTES: ColorPalette[] = [
+  {
+    id: 'mono-chalk',
+    group: 'monochromatic',
+    nameEn: 'Chalk Monolith',
+    nameFa: 'تک‌رنگ گچی',
+    colors: ['#EAE7E1', '#F7F5F0', '#D4CFC6', '#B9B2A6'],
+  },
+  {
+    id: 'mono-slate',
+    group: 'monochromatic',
+    nameEn: 'Deep Slate',
+    nameFa: 'خاکستری تخته سنگی',
+    colors: ['#1B2026', '#2C343D', '#4A5562', '#8B97A6'],
+  },
+  {
+    id: 'neutral-linen',
+    group: 'neutral',
+    nameEn: 'Architectural Linen',
+    nameFa: 'کتان معماری',
+    colors: ['#DCD6CC', '#ECE8E1', '#9F978B', '#59534A'],
+  },
+  {
+    id: 'neutral-travertine',
+    group: 'neutral',
+    nameEn: 'Silver Travertine',
+    nameFa: 'تراورتن نقره‌ای',
+    colors: ['#C9C4BC', '#E2DDD5', '#8C867D', '#3F3C37'],
+  },
+  {
+    id: 'earth-terracotta',
+    group: 'earth',
+    nameEn: 'Burnt Ochre & Clay',
+    nameFa: 'اخرای سوخته و رس',
+    colors: ['#D8C7B4', '#B97856', '#7B462E', '#E9DFD3'],
+  },
+  {
+    id: 'earth-desert',
+    group: 'earth',
+    nameEn: 'Sahara Mineral',
+    nameFa: 'کانی صحرا',
+    colors: ['#E3D4BF', '#C3A27E', '#8A6747', '#4D3725'],
+  },
+  {
+    id: 'ivory-champagne',
+    group: 'ivory-beige',
+    nameEn: 'Raw Ivory & Limestone',
+    nameFa: 'عاجی خام و آهک',
+    colors: ['#F3EFE6', '#FAF7F0', '#DFD5C5', '#B5A894'],
+  },
+  {
+    id: 'ivory-warm-dune',
+    group: 'ivory-beige',
+    nameEn: 'Warm Beige Dune',
+    nameFa: 'تپه بژ گرم',
+    colors: ['#E7DEC8', '#F2EBDC', '#C9B898', '#8D7B5D'],
+  },
+  {
+    id: 'bw-obsidian',
+    group: 'black-white',
+    nameEn: 'Obsidian Relief',
+    nameFa: 'سیاه ابسیدین',
+    colors: ['#101215', '#1E2228', '#39404A', '#E8ECF2'],
+  },
+  {
+    id: 'bw-gallery',
+    group: 'black-white',
+    nameEn: 'Gallery Contrast',
+    nameFa: 'کنتراست گالری',
+    colors: ['#F5F5F3', '#FFFFFF', '#181A1D', '#7E828A'],
+  },
+  {
+    id: 'gold-ivory',
+    group: 'gold-metallic',
+    nameEn: 'Ivory & 24K Foil',
+    nameFa: 'عاجی و ورق طلا',
+    colors: ['#F2ECE1', '#FAF6EE', '#C9A45A', '#8E6D2F'],
+  },
+  {
+    id: 'gold-silver-noir',
+    group: 'gold-metallic',
+    nameEn: 'Noir & Liquid Silver',
+    nameFa: 'سیاه و نقره مایع',
+    colors: ['#121418', '#21252C', '#C4CCD6', '#8B95A3'],
+  },
+];
